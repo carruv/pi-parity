@@ -1,0 +1,488 @@
+{
+  "formato": "pphyb-run-2",
+  "x": "1000000000000000000000000000",
+  "completo": true,
+  "git": "e8eeb3cdc1c5",
+  "espressione": "1e27",
+  "sistema": {
+    "os": "linux",
+    "compilatore": "13.3.0",
+    "cpu": "AMD EPYC 7742 64-Core Processor",
+    "core_fisici": 64,
+    "thread_logici": 128,
+    "thread_openmp": 61,
+    "memoria_GB": 125.62,
+    "cpu_affinita": 128,
+    "cpu_quota_cgroup": 61.44,
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "sm": 128,
+    "cc": "8.9",
+    "clock_MHz": 2580,
+    "memoria_gpu_GB": 23.5184,
+    "driver": 13020,
+    "runtime": 13020
+  },
+  "parametri": {
+    "z": 207178987,
+    "zk": 4,
+    "d0": 29452,
+    "U": 23297460565,
+    "L2": 63095734448,
+    "N0s": 251188,
+    "L_blocco": 16384,
+    "batch": 32768,
+    "C": 1,
+    "c": 1,
+    "chb": 16,
+    "M_bit": 8,
+    "cpu_only": false,
+    "piccole_gpu": true,
+    "dstar_fisso": 3141,
+    "dstar": 3141,
+    "thread_preparazione": 7,
+    "thread_cammini_subito": 7,
+    "ymax_walk": "100000000000000000000000000000000000000",
+    "d_grandi_sotto": 1
+  },
+  "risultato": {
+    "T_mod4": 3,
+    "T_odd_mod": 225,
+    "T_odd_bit_validi": 8,
+    "parita_pi": 1,
+    "errori_blocco": 0
+  },
+  "controlli": {
+    "frazione_ricontrollo": 0.001,
+    "seme_ricontrollo": 12588986395819750338,
+    "blocchi_ricontrollati": 4434022,
+    "termini_ricontrollati": 71052274543,
+    "differenze_ricontrollo": 0,
+    "M10_controllati": 11,
+    "M10_diversi": 0,
+    "M10_mod256": "1,255,1,2,233,208,212,13,136,34,70"
+  },
+  "catena_radici": {
+    "k2": {
+      "radice": 31622776601683,
+      "parita_pi": 1
+    },
+    "k3": {
+      "radice": 1000000000,
+      "parita_pi": 0
+    },
+    "k4": {
+      "radice": 5623413,
+      "parita_pi": 1
+    },
+    "k5": {
+      "radice": 251188,
+      "parita_pi": 0
+    },
+    "k6": {
+      "radice": 31622,
+      "parita_pi": 1
+    },
+    "k7": {
+      "radice": 7196,
+      "parita_pi": 1
+    },
+    "k8": {
+      "radice": 2371,
+      "parita_pi": 1
+    },
+    "k9": {
+      "radice": 1000,
+      "parita_pi": 0
+    },
+    "k10": {
+      "radice": 501,
+      "parita_pi": 1
+    },
+    "k11": {
+      "radice": 284,
+      "parita_pi": 1
+    },
+    "k12": {
+      "radice": 177,
+      "parita_pi": 0
+    },
+    "k13": {
+      "radice": 119,
+      "parita_pi": 0
+    },
+    "k14": {
+      "radice": 84,
+      "parita_pi": 1
+    },
+    "k15": {
+      "radice": 63,
+      "parita_pi": 0
+    },
+    "k16": {
+      "radice": 48,
+      "parita_pi": 1
+    },
+    "k17": {
+      "radice": 38,
+      "parita_pi": 0
+    },
+    "k18": {
+      "radice": 31,
+      "parita_pi": 1
+    },
+    "k19": {
+      "radice": 26,
+      "parita_pi": 1
+    },
+    "k20": {
+      "radice": 22,
+      "parita_pi": 0
+    },
+    "k21": {
+      "radice": 19,
+      "parita_pi": 0
+    },
+    "k22": {
+      "radice": 16,
+      "parita_pi": 0
+    },
+    "k23": {
+      "radice": 14,
+      "parita_pi": 0
+    },
+    "k24": {
+      "radice": 13,
+      "parita_pi": 0
+    },
+    "k25": {
+      "radice": 12,
+      "parita_pi": 1
+    },
+    "k26": {
+      "radice": 10,
+      "parita_pi": 0
+    },
+    "k27": {
+      "radice": 10,
+      "parita_pi": 0
+    },
+    "k28": {
+      "radice": 9,
+      "parita_pi": 0
+    },
+    "k29": {
+      "radice": 8,
+      "parita_pi": 0
+    },
+    "k30": {
+      "radice": 7,
+      "parita_pi": 0
+    },
+    "k31": {
+      "radice": 7,
+      "parita_pi": 0
+    },
+    "k32": {
+      "radice": 6,
+      "parita_pi": 1
+    },
+    "k33": {
+      "radice": 6,
+      "parita_pi": 1
+    },
+    "k34": {
+      "radice": 6,
+      "parita_pi": 1
+    },
+    "k35": {
+      "radice": 5,
+      "parita_pi": 1
+    },
+    "k36": {
+      "radice": 5,
+      "parita_pi": 1
+    },
+    "k37": {
+      "radice": 5,
+      "parita_pi": 1
+    },
+    "k38": {
+      "radice": 5,
+      "parita_pi": 1
+    },
+    "k39": {
+      "radice": 4,
+      "parita_pi": 0
+    },
+    "k40": {
+      "radice": 4,
+      "parita_pi": 0
+    },
+    "k41": {
+      "radice": 4,
+      "parita_pi": 0
+    },
+    "k42": {
+      "radice": 4,
+      "parita_pi": 0
+    },
+    "k43": {
+      "radice": 4,
+      "parita_pi": 0
+    },
+    "k44": {
+      "radice": 4,
+      "parita_pi": 0
+    },
+    "k45": {
+      "radice": 3,
+      "parita_pi": 0
+    },
+    "k46": {
+      "radice": 3,
+      "parita_pi": 0
+    },
+    "k47": {
+      "radice": 3,
+      "parita_pi": 0
+    },
+    "k48": {
+      "radice": 3,
+      "parita_pi": 0
+    },
+    "k49": {
+      "radice": 3,
+      "parita_pi": 0
+    },
+    "k50": {
+      "radice": 3,
+      "parita_pi": 0
+    },
+    "k51": {
+      "radice": 3,
+      "parita_pi": 0
+    },
+    "k52": {
+      "radice": 3,
+      "parita_pi": 0
+    },
+    "k53": {
+      "radice": 3,
+      "parita_pi": 0
+    },
+    "k54": {
+      "radice": 3,
+      "parita_pi": 0
+    },
+    "k55": {
+      "radice": 3,
+      "parita_pi": 0
+    },
+    "k56": {
+      "radice": 3,
+      "parita_pi": 0
+    },
+    "k57": {
+      "radice": 2,
+      "parita_pi": 1
+    },
+    "k58": {
+      "radice": 2,
+      "parita_pi": 1
+    },
+    "k59": {
+      "radice": 2,
+      "parita_pi": 1
+    },
+    "k60": {
+      "radice": 2,
+      "parita_pi": 1
+    },
+    "k61": {
+      "radice": 2,
+      "parita_pi": 1
+    },
+    "k62": {
+      "radice": 2,
+      "parita_pi": 1
+    },
+    "k63": {
+      "radice": 2,
+      "parita_pi": 1
+    },
+    "k64": {
+      "radice": 2,
+      "parita_pi": 1
+    },
+    "k65": {
+      "radice": 2,
+      "parita_pi": 1
+    },
+    "k66": {
+      "radice": 2,
+      "parita_pi": 1
+    },
+    "k67": {
+      "radice": 2,
+      "parita_pi": 1
+    },
+    "k68": {
+      "radice": 2,
+      "parita_pi": 1
+    },
+    "k69": {
+      "radice": 2,
+      "parita_pi": 1
+    },
+    "k70": {
+      "radice": 2,
+      "parita_pi": 1
+    },
+    "k71": {
+      "radice": 2,
+      "parita_pi": 1
+    },
+    "k72": {
+      "radice": 2,
+      "parita_pi": 1
+    },
+    "k73": {
+      "radice": 2,
+      "parita_pi": 1
+    },
+    "k74": {
+      "radice": 2,
+      "parita_pi": 1
+    },
+    "k75": {
+      "radice": 2,
+      "parita_pi": 1
+    },
+    "k76": {
+      "radice": 2,
+      "parita_pi": 1
+    },
+    "k77": {
+      "radice": 2,
+      "parita_pi": 1
+    },
+    "k78": {
+      "radice": 2,
+      "parita_pi": 1
+    },
+    "k79": {
+      "radice": 2,
+      "parita_pi": 1
+    },
+    "k80": {
+      "radice": 2,
+      "parita_pi": 1
+    },
+    "k81": {
+      "radice": 2,
+      "parita_pi": 1
+    },
+    "k82": {
+      "radice": 2,
+      "parita_pi": 1
+    },
+    "k83": {
+      "radice": 2,
+      "parita_pi": 1
+    },
+    "k84": {
+      "radice": 2,
+      "parita_pi": 1
+    },
+    "k85": {
+      "radice": 2,
+      "parita_pi": 1
+    },
+    "k86": {
+      "radice": 2,
+      "parita_pi": 1
+    },
+    "k87": {
+      "radice": 2,
+      "parita_pi": 1
+    },
+    "k88": {
+      "radice": 2,
+      "parita_pi": 1
+    },
+    "k89": {
+      "radice": 2,
+      "parita_pi": 1
+    }
+  },
+  "somme_mod_2^32": {
+    "cammino_A": 2371557972,
+    "gpu_k32": 4027626906,
+    "gpu_k64": 3555389332,
+    "gpu_pdiv32": 3460850608,
+    "gpu_pdiv64": 3967533112,
+    "parti_piccole_cpu": 153746221,
+    "coda": 2847914238,
+    "D_odd_U": 1981835246,
+    "Mprimo_z": 118,
+    "T_odd_u64": 1276424161
+  },
+  "gpu": {
+    "k32": {
+      "blocchi": 3464356373,
+      "termini": 5.60847e+13,
+      "s_kernel": 45.2297,
+      "termini_al_s_kernel": 1.24e+12
+    },
+    "k64": {
+      "blocchi": 874134810,
+      "termini": 1.43217e+13,
+      "s_kernel": 23.9352,
+      "termini_al_s_kernel": 5.98354e+11
+    },
+    "pdiv32": {
+      "blocchi": 97186486,
+      "termini": 6.74214e+11,
+      "s_kernel": 1.74837,
+      "termini_al_s_kernel": 3.85625e+11
+    },
+    "pdiv64": {
+      "blocchi": 1478794,
+      "termini": 2.19827e+10,
+      "s_kernel": 0.11502,
+      "termini_al_s_kernel": 1.91121e+11
+    },
+    "s_attesa_host": 0.223276,
+    "s_fine_gpu": 228.125
+  },
+  "cammino_cpu": {
+    "d": 1274,
+    "passi": 496407506255,
+    "s_thread": 2863.71
+  },
+  "parti_piccole_cpu": {
+    "d": 83965252,
+    "s_thread": 2755.48
+  },
+  "spazzata": {
+    "valori_mu": 63095734448,
+    "valori_tau": 23297460565,
+    "richieste": 84122373111,
+    "richieste_puntuali": 4495107,
+    "s_crivello_mu": 34.8272,
+    "s_crivello_tau": 18.5467,
+    "s_richieste": 15.1897,
+    "s_fase_B": 25.5078,
+    "s_coda": 2.37118,
+    "s_preparazione": 0.600267,
+    "s_totale": 97.0502,
+    "memoria_MB": 147.915
+  },
+  "tempi": {
+    "totale": 242.354,
+    "spazzata_parete": 97.0693,
+    "fine_gpu": 228.125,
+    "fine_cpu": 242.309,
+    "picco_memoria_MB": 1541.52
+  }
+}

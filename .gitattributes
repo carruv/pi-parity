@@ -1,0 +1,6 @@
+* text=auto
+*.sh text eol=lf
+# The time-stamped results files must be checked out byte for byte on every platform (SHA-256, OpenTimestamps)
+results/RISULTATI-v1.0* -text
+*.ots binary
+results/ORIGINAL-SOURCE* -text

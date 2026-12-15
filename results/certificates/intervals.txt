@@ -1,0 +1,17 @@
+Lucas certificates verified 58784
+10^26   shift 29738   primes 495
+2^92   shift 26447   primes 419
+5^40   shift 68262   primes 1034
+2^93   shift 12621   primes 207
+2^94   shift 23534   primes 365
+2^95   shift 66681   primes 988
+3^60   shift 77108   primes 1158
+5^41   shift 30831   primes 486
+2^96   shift 95103   primes 1416
+3^61   shift 48279   primes 735
+2^97   shift 90095   primes 1365
+10^30   shift 34484   primes 490
+10^31   shift 76018   primes 1055
+10^32   shift 72158   primes 1000
+Integers checked 751359 primes 11213 composites 740146
+The absolute parities are not tested by this calculation.

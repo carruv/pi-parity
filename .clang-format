@@ -1,0 +1,10 @@
+# Formatting of the C++ and CUDA sources: clang-format -i src/*/*.hpp src/*/*.cpp src/gpu/* tests/*.cpp reference/*.cpp
+BasedOnStyle: Google
+ColumnLimit: 120
+IndentWidth: 2
+AllowShortFunctionsOnASingleLine: All
+AllowShortIfStatementsOnASingleLine: WithoutElse
+AllowShortLoopsOnASingleLine: true
+DerivePointerAlignment: false
+PointerAlignment: Left
+SortIncludes: true

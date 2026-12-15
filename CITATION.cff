@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite it as below."
+title: "pi-parity: parity of pi(x) up to 2^107 with a CPU + GPU pipeline"
+type: software
+authors:
+  - family-names: Carrubba
+    given-names: Giovanni
+license: MIT
+version: "1.1"
+date-released: "2026-12-15"
+repository-code: "https://github.com/carruv/pi-parity"
+keywords:
+  - prime counting function
+  - parity of pi(x)
+  - GPU
+references:
+  - type: article
+    title: "Deterministic methods to find primes"
+    authors:
+      - family-names: Tao
+        given-names: Terence
+      - family-names: Croot
+        given-names: Ernest
+      - family-names: Helfgott
+        given-names: Harald
+    journal: "Mathematics of Computation"
+    volume: 81
+    year: 2012
+  - type: unpublished
+    title: "Quick computation of the parity of pi(x)"
+    authors:
+      - family-names: Lifchitz
+        given-names: Henri
+    year: 1998
+    url: "http://www.primenumbers.net/Henri/us/ParPius.htm"

@@ -1,0 +1,4 @@
+# LeakSanitizer: allocations made inside the NVIDIA driver libraries (CUDA, and NVML loaded with dlopen for the
+# telemetry) live until the end of the process and are not ours. Only these libraries: leaks in our code are reported.
+leak:libcuda.so
+leak:libnvidia-ml.so

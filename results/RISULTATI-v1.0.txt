@@ -1,0 +1,23 @@
+Parity of pi(x)
+Date: 2026-11-28
+Code: commit 2a9872f5579770ee48dda479bb1d9964683e5c0b
+Every value was computed twice, on different machines: campaign A at x, campaign B at x - r
+(with the primes in (x - r, x] counted separately); the B parity is pi(x - r) + #primes mod 2.
+
+x       parity A parity B       r  primes in (x-r, x]  outcome
+10^26          1        1   29738                 495  A = B
+2^92           0        0   26447                 419  A = B
+5^40           0        0   68262                1034  A = B
+3^60           0        0   77108                1158  A = B
+2^96           1        1   95103                1416  A = B
+10^30          1        1   34484                 490  A = B
+5^41           1        1   30831                 486  A = B
+3^61           1        1   48279                 735  A = B
+2^97           1        1   90095                1365  A = B
+10^31          0        0   76018                1055  A = B
+10^32          0        0   72158                1000  A = B
+2^93           1        1   12621                 207  A = B
+2^94           1        1   23534                 365  A = B
+2^95           0        0   66681                 988  A = B
+
+parity 1 = pi(x) odd, parity 0 = pi(x) even.
