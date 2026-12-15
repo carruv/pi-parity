@@ -9,7 +9,7 @@
 | `RISULTATI-v1.0.txt.ots` | OpenTimestamps receipt of `RISULTATI-v1.0.txt`, stamped on 2026-11-29, unchanged. It contains the same SHA-256 and the pending attestations of three calendars. |
 | `RISULTATI-v1.0.txt.upgraded.ots` | The same receipt completed with `ots upgrade` on 2026-12-15: it adds the Bitcoin attestations, blocks 978059 and 978065 (mined on 2026-11-29 at 10:30 and 12:00 UTC). |
 | `ORIGINAL-SOURCE.sha256.txt` | SHA-256 of `ORIGINAL-SOURCE.tar`, the source archive of version 1.0 (the 56 files of development commit `2a9872f5579770ee48dda479bb1d9964683e5c0b` that make up version 1.0, written with `git archive`). The archive is not in this repository; it is available from the author on request. |
-| `ORIGINAL-SOURCE.tar.ots` | OpenTimestamps receipt of `ORIGINAL-SOURCE.tar`, stamped on 2026-12-15 (pending attestations of the calendars). |
+| `ORIGINAL-SOURCE.tar.ots` | OpenTimestamps receipt of `ORIGINAL-SOURCE.tar`, stamped on 2026-12-15 and completed with `ots upgrade`: attested in Bitcoin block 980319 (merkle root `f079ade8dded0ed2d82a823778d94299696a62c6a07fc73e1fc4689f32b065a3`, 2026-12-15 20:03 UTC); `ots verify` checks it against the archive. |
 
 The first three files keep the names they had when they were stamped (the development notes were in Italian;
 *risultati* means *results*). Git is told not to convert their line endings (`.gitattributes`), so a checkout
